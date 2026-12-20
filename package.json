@@ -36,5 +36,9 @@
     "smtp-server": "^3.19.2",
     "tailwindcss": "^4",
     "typescript": "^5"
+  },
+  "overrides": {
+    "effect": "3.22.1",
+    "readdir-glob": "^4.0.0"
   }
 }
